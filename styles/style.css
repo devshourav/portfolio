@@ -1,0 +1,263 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "lato";
+}
+/* Global Styles */
+.section-title{
+    font-size: 40px;
+    font-weight: 900;
+    margin-bottom: 24px;
+    color: #272727;
+    text-align: center;
+}
+.section-para{
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    color: #272727;
+    opacity: 0.6;
+}
+.primary-btn{
+    padding: 20px 43px;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 600;
+    border: none;
+    color:#fff;
+    background-color: #E55473;
+    cursor: pointer;
+
+}
+
+/* Styling Hero section */
+.banner{
+    background-color: rgba(229, 84, 115, 0.1);
+    margin-bottom: 54px;
+}
+.container{
+    width: 75%;
+    max-width: 1440px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 97px;
+
+}
+.banner-texts{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 32px;
+}
+.banner-img{
+    padding-top: 50px;
+   
+}
+.banner-img img{
+    width: 100%;
+}
+.container .banner-title{
+    font-size: 80px;
+    font-weight: 900;
+    color: #272727;
+}
+/* Styling main section */
+main .container{
+    margin-top: 124px;
+}
+/* Styling Featured Section */
+.featured-container{
+    width: 75%;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+.ftitle{
+    text-align: center;
+}
+.ftitle .section-para{
+    width: 41.25%;
+    margin-bottom: 48px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.flower-container{
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+}
+.fcontainer{
+    width: 464px;
+    height:538px;
+    border-radius:300px 300px 0 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    margin-bottom: 32px;
+    
+}
+ .cont1{
+    background-color: rgba(167, 33, 98, 0.15);
+}
+.cont2{
+    background-color:rgba(5, 151, 160, 0.15);
+    
+}
+.cont2 img{
+    margin-bottom: 51px;
+}
+.cont3{
+    background-color: rgba(71, 125, 17, 0.15);
+}
+.flower-container a{
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 35px;
+    color: #272727;
+}
+/* Styling trust section*/
+.trust-cont{
+    width: 75%;
+    margin: 0 auto;
+    background-color: rgba(39, 39, 39, 0.05);
+    border-radius: 8px;
+    padding: 86px 175px;
+    
+}
+.flex-content{
+    display: flex;
+    justify-content: space-evenly;
+
+}
+.tcontent{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+/* Styling Sale*/
+#sale{
+    background-color: rgba(229, 84, 115, 0.05);
+}
+.sale-wrapper{
+    width: 75%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 0;
+}
+.sale-texts{
+    text-align: center;
+    width: 50%;
+}
+.sale-texts .sale-title{
+    font-size: 40;
+    font-weight: 900;
+    color: #272727;
+    margin-bottom: 24px;
+}
+.sale-texts .sale-title span{
+    color: #E55473;
+}
+.sale-texts .section-para{
+    margin-bottom: 32px;
+}
+.sale-img img{
+    width: 100%;
+}
+/* Instagram Section styles */
+.insta-title .section-para{
+    text-align: center;
+    margin-bottom: 48px;
+}
+.insta-grid{
+display: flex;
+gap: 24px;
+}
+.insta-grid img{
+    border-radius: 8px;
+    border: none;
+}
+/* Styling Deals Section */
+.dealb{
+    margin-bottom: 128px;
+}
+.deal{
+    width: 75%;
+    max-width: 1440px;
+    margin: 0 auto;
+    background-image: url(../Flower-Asset/Rectangle\ 9.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    border-radius: 8px;
+    padding: 122px 287px;
+}
+.deal-contents{
+    max-width: 866px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.deal-contents .section-para{
+    margin-bottom: 48px;
+}
+.deal-contents .form{
+    max-width: 866px;
+    display: flex;
+    gap: 16px;
+    justify-content: space-between;
+    align-items: center;
+}
+.deal-contents .form input[type="email"]{
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 22px;
+    border: none;
+    width: 700px;
+}
+input[type="email"]::placeholder{
+    font-size: 16px;
+    font-weight: 400;
+    color: #272727;
+    opacity: 0.6;
+}
+/* styling footer */
+.footer{
+    background-color: #111010;
+    padding: 128px 648px; 
+    display: flex;
+}
+.footer-contents{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.footer-contents h1{
+    text-align: center;
+    font-size: 48px;
+    font-weight: 900;
+    color: #ffffff;
+    margin-bottom: 24px;
+}   
+.footer-contents .section-para{
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 32px;
+}    
+.footer-contents .copyright{
+
+    text-align: center;
+    font-size: 16px;
+    font-weight: 400;
+    color: #fff;
+    opacity: 0.4;
+
+}    
