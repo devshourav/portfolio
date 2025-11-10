@@ -187,7 +187,7 @@ main section{
      color: #474747;
 
 }
-/* Styling skills section */
+/* Styling What I do section */
 .skills .section-desc{
     margin-bottom: 50px;
 }
@@ -300,4 +300,33 @@ main section{
     padding: 18px 30px;
 
 }
+/* Responsive Media Query */
+@media screen  and (max-width: 576px){
+    .skill{
+        flex-direction: column;
+    }
+    .resume-par{
+        flex-direction: column;
+        gap: 40px;
+        padding: 20px;
+        justify-content: center;
+        align-items: center;
+    }
+    .footer{
+        flex-direction: column;
+        padding: 20px;
+    }
+    .footer-column{
+        width: 100%;
+        text-align: center;
+    }
+    .about{
+        padding: 20px;
+    }
+    .about .about-items{
+        flex-direction: column;
+    }
+   
+}
+
 
